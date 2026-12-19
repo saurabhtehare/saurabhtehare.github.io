@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saurabh Tehare portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a business analyst who builds AI-assisted products in employee health insurance. It opens with a portrait, title and skills, then headline figures, case studies with a before-and-after bar chart and a diagram of HR platforms syncing into insurance records, experience, lessons and contact. Deep green and white with lime and coral accents, like a personal site or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--g2:#0a5a4d;--deep:#002d26;--lime:#e6f5c8;--coral:#ff6f59;
+--bg:light-dark(#ffffff,#08140f);--ink:light-dark(#0f1d19,#eaf2ee);--soft:light-dark(#4b5f59,#a3b8b0);--line:light-dark(#dfe8e4,#1d3029);--panel:light-dark(#f2f7f4,#0f211b);--acc:light-dark(#00463c,#e6f5c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.2vw,46px);line-height:1.05}
+h3{font-size:22px;line-height:1.2}
+p{margin:0 0 14px;max-width:64ch}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{color:var(--soft);font-size:15px;font-weight:500;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:22px;height:2px;background:var(--coral)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.head p{color:var(--soft);font-size:17px;margin:0}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}
+nav .mk{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px;background:var(--lime);color:var(--g);font:700 17px "Inter Tight",sans-serif;letter-spacing:-.02em}
+nav .mk:hover,nav .mk:focus-visible{background:#fff;color:var(--g)}
+nav div{display:flex;gap:2px;overflow-x:auto}
+nav a{text-decoration:none;color:#d4e8df;padding:10px 12px;border-radius:8px;font-size:15px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:#fff;background:#ffffff14;outline:none}
+
+/* hero */
+header{background:var(--g);color:#fff;padding-top:clamp(36px,5vw,72px);padding-bottom:0;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-10%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,#0f6b5b,#00463c00);pointer-events:none}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
+.hero .txt{padding-bottom:clamp(36px,5vw,72px)}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--lime);background:#ffffff12;border:1px solid #ffffff22;padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#9be37a;box-shadow:0 0 0 4px #9be37a33}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:.98;font-weight:700;margin-bottom:16px}
+.title{font:600 clamp(19px,2vw,23px)/1.3 "Inter Tight",sans-serif;color:var(--lime);margin-bottom:16px}
+.hero p{color:#cfe3da;font-size:17.5px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.chips span{font-size:14px;padding:6px 12px;border-radius:99px;background:#ffffff10;border:1px solid #ffffff26;color:#eaf5ef}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;text-decoration:none;font:600 15.5px Inter,sans-serif;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.a{background:var(--lime);color:var(--g)}
+.btn.b{color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff55}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* portrait */
+.port{position:relative;align-self:center;max-width:360px;justify-self:end;width:100%;margin-bottom:clamp(36px,5vw,72px)}
+.frame{position:relative;aspect-ratio:1;border-radius:28px;box-shadow:0 0 0 6px #ffffff14,0 30px 60px -20px #00000066;overflow:hidden;background:linear-gradient(160deg,#e6f5c8,#b9dcc9)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.mono{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(80px,12vw,140px) "Inter Tight",sans-serif;color:var(--g);letter-spacing:-.04em}
+.frame img+.mono{display:none}
+.badge{position:absolute;left:-28px;bottom:36px;background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 20px 40px -12px #00000055;max-width:240px;color:#0f1d19}
+.badge small{display:block;font-size:13px;color:#4b5f59}
+.badge b{font:600 15.5px/1.3 "Inter Tight",sans-serif}
+.badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:6px}
+
+/* figures */
+.figs{background:var(--deep);color:#fff;padding-block:28px;padding-inline:max(5vw,16px)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs div div{padding:8px 20px 8px 0;border-left:1px solid #ffffff1f;padding-left:20px}
+.figs div div:first-child{border-left:0;padding-left:0}
+.figs b{display:block;font:700 clamp(30px,3.6vw,44px)/1.05 "Inter Tight",sans-serif;color:var(--lime);letter-spacing:-.02em}
+.figs span{color:#b9d2c8;font-size:14.5px}
+
+/* intro */
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px)}
+.intro blockquote{margin:0;font:600 clamp(24px,3vw,34px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.intro blockquote span{color:var(--coral)}
+.intro p{color:var(--soft);font-size:17px}
+
+/* case studies */
+.work{background:var(--panel)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);background:var(--bg);border-radius:24px;padding:clamp(24px,3.5vw,44px);margin-bottom:24px;border:1px solid var(--line)}
+.case.feat{background:var(--g);color:#fff;border:0}
+.case.feat p,.case.feat li{color:#cfe3da}
+.case h3{font-size:clamp(24px,2.6vw,32px);margin:10px 0 14px}
+.case p{color:var(--soft)}
+.case ul{margin:0;padding:0;list-style:none}
+.case li{padding:12px 0 12px 28px;border-top:1px solid var(--line);position:relative;color:var(--soft)}
+.case.feat li{border-color:#ffffff1f}
+.case li::before{content:"";position:absolute;left:0;top:21px;width:12px;height:2px;background:var(--coral)}
+.case li b{color:var(--ink);font-weight:600}
+.case.feat li b{color:#fff}
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--panel);color:var(--acc)}
+.st i{width:7px;height:7px;border-radius:50%;background:#2f9e5b}
+.st.wip i{background:var(--coral);animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.st.wip i{animation:none}}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font-size:13.5px;padding:4px 10px;border-radius:8px;background:var(--panel);color:var(--soft)}
+.case.feat .tags span{background:#ffffff12;color:#eaf5ef}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid2 .case{grid-template-columns:minmax(0,1fr);margin:0;gap:0}
+#map{width:100%;height:auto;align-self:center}
+
+/* chat mock */
+.chat{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px;align-self:center}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45}
+.msg.u{align-self:flex-end;background:var(--lime);color:var(--g);border-bottom-right-radius:4px}
+.msg.b{background:#ffffff16;color:#eaf5ef;border-bottom-left-radius:4px}
+.plan{background:#fff;color:#0f1d19;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;font-size:14.5px;max-width:85%}
+.plan b{font-family:"Inter Tight",sans-serif}
+.plan span{color:#4b5f59}
+.typing{display:flex;gap:4px;padding:12px 14px;background:#ffffff16;border-radius:16px;width:max-content}
+.typing i{width:6px;height:6px;border-radius:50%;background:#cfe3da;opacity:.6}
+.note{font-size:13px;color:#9fbdb1;margin-top:4px}
+
+.result{align-self:center;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:20px;padding:24px}
+.rk{color:#b9d2c8;font-size:14.5px}
+.bar{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;margin:14px 0;font-size:14.5px;color:#cfe3da}
+.bar div{height:12px;background:#ffffff14;border-radius:6px}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--coral)}
+.bar b{color:#fff;font-weight:600}
+.big{font:700 clamp(56px,7vw,88px)/1 "Inter Tight",sans-serif;color:var(--lime);margin-top:26px;letter-spacing:-.03em}
+.lightchat{background:var(--panel);border-color:var(--line)}
+.lightchat .msg.b,.lightchat .typing{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.lightchat .msg.u{background:var(--g);color:#fff}
+.lightchat .plan{border:1px solid var(--line)}
+.lightchat .note{color:var(--soft)}
+.lightchat .typing i{background:var(--soft)}
+.st.wip{background:#ff6f5922;color:light-dark(#b8432f,#ff9d8c)}
+
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.sk h3{font-size:18px;margin-bottom:12px;padding-top:16px;border-top:2px solid var(--ink)}
+.sk .tags{margin-top:0}
+
+/* experience */
+.exp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.exp:last-child{border-bottom:1px solid var(--line)}
+.exp .when{color:var(--soft);font-size:15px}
+.exp h3{font-size:21px;margin-bottom:4px}
+.exp .co{color:var(--acc);font-weight:600;margin-bottom:10px}
+.exp p{color:var(--soft)}
+
+/* lessons */
+.lessons{background:var(--panel)}
+.les{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.les div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px}
+.les h3{font-size:18px;margin-bottom:8px}
+.les p{color:var(--soft);font-size:15.5px;margin:0}
+
+footer{background:var(--g);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:28px;align-items:end}
+footer h2{font-size:clamp(34px,5vw,60px);line-height:1}
+footer p{color:#cfe3da;margin-top:14px}
+footer small{display:block;color:#93b8aa;font-size:13px;margin-top:48px;padding-top:20px;border-top:1px solid #ffffff1f}
+
+@media(max-width:900px){
+ .hero,.intro .wrap,.case,.head,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .port{justify-self:center;max-width:300px}
+ .badge{left:-8px}
+ .figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+ .figs div div:nth-child(3){border-left:0;padding-left:0}
+ .grid2,.sk,.les{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .exp{grid-template-columns:minmax(0,1fr);gap:6px}
+}
+.flow{display:none}
+@media(max-width:600px){
+ .grid2,.sk,.les{grid-template-columns:minmax(0,1fr)}
+ nav .wrap>div a{padding:10px 8px;font-size:14px}
+ .port{order:-1;justify-self:start;max-width:132px;margin:0 0 4px}
+ .frame{border-radius:22px;box-shadow:0 0 0 4px #ffffff1f}
+ .mono{font-size:56px}
+ .badge{display:none}
+ .hero{gap:20px}
+ .hero h1{font-size:44px}
+ .cta .btn{flex:1 1 100%;justify-content:center}
+ #map{display:none}
+ .flow{display:flex;flex-direction:column;gap:10px;background:var(--panel);border-radius:18px;padding:18px}
+ .fl{font-size:13.5px;color:var(--soft);font-weight:500}
+ .fc,.fo{display:flex;flex-wrap:wrap;gap:6px}
+ .fc span{font-size:14px;padding:5px 11px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+ .fo span{font-size:14.5px;font-weight:600;padding:9px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--coral);flex:1 1 100%}
+ .fa{width:2px;height:18px;background:var(--coral);margin-left:22px}
+ .figs .wrap{row-gap:0}
+ .figs div div{padding:14px 0 14px 16px}
+ .figs div div:nth-child(odd){border-left:0;padding-left:0;padding-right:16px}
+ .figs div div:nth-child(-n+2){border-bottom:1px solid #ffffff1f}
+ .figs b{font-size:30px}
+ .fh{align-self:flex-start;background:var(--g);color:var(--lime);font:700 16px "Inter Tight",sans-serif;padding:10px 16px;border-radius:99px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><a class="mk" href="#" aria-label="Saurabh Tehare, back to top">ST</a><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band">
+ <div class="wrap hero">
+  <div class="txt">
+   <div class="avail"><i></i>Pazcare · Bengaluru</div>
+   <h1>Saurabh Tehare</h1>
+   <div class="title">Business Analyst · AI-Assisted Product Builder</div>
+   <p>I'm a Business Analyst who got tired of waiting for engineering tickets to become solutions, so I started using AI-assisted development to build and ship them myself. I own features end to end, from problem framing to production.</p>
+   <div class="chips"><span>LLMs</span><span>Azure OpenAI</span><span>Claude Code</span><span>MCP</span><span>Python</span><span>SQL</span><span>AWS</span><span>Power BI</span></div>
+   <div class="cta"><a class="btn a" href="#work">View case studies</a><a class="btn b" href="https://www.linkedin.com/in/saurabhtehare/">Connect on LinkedIn</a></div>
+  </div>
+  <div class="port">
+   <div class="frame"><img src="photo.jpg" alt="Portrait of Saurabh Tehare" onerror="this.remove()"><div class="mono">ST</div></div>
+   <div class="badge"><small>Currently building</small><b><i></i>AI tools for insurance teams</b></div>
+  </div>
+ </div>
+</header>
+
+<section class="figs" aria-label="Highlights"><div class="wrap">
+ <div><b>40–60 hrs</b><span>analyst time saved every month</span></div>
+ <div><b>10–20 min</b><span>per client claim report, down from 30–55</span></div>
+ <div><b>20+</b><span>client companies kept in sync</span></div>
+ <div><b>1,100+</b><span>code changes shipped with AI</span></div>
+</div></section>
+
+<section class="band intro"><div class="wrap">
+ <blockquote>I bridge business and engineering: I frame the problem, write the logic, and <span>ship it to production</span> myself.</blockquote>
+ <div>
+  <p>My work sits where insurance meets HR data. When a company hires or loses someone, their health cover has to change too. When an employee files a claim, the claims team needs clean records. When someone shops for cover, they deserve straight answers.</p>
+  <p>I bring insurance expertise in claims, ICR, settlement ratios, TAT, deductions and rejections, and I use AI coding agents like Claude Code to turn requirements into working products, then check the business logic and data quality myself.</p>
+ </div>
+</div></section>
+
+<section class="band work" id="work"><div class="wrap">
+ <div class="head"><div><div class="kick">Selected work</div><h2>Case studies</h2></div><p>Each one started as a business problem. Client names and unreleased product details stay private.</p></div>
+
+ <article class="case feat">
+  <div>
+   <span class="st"><i></i>Live in production</span>
+   <h3>Claim Analysis platform</h3>
+   <p>Customer Success rebuilt client claim decks by hand from insurer exports. With 30+ insurers and TPAs, every file came in a different format, across 150+ accounts. I designed and built a self-serve platform to fix that, end to end, in 3 months.</p>
+   <ul>
+    <li><b>Upload a raw claims file</b>; AI-assisted mapping reconciles the columns and the analyst confirms</li>
+    <li><b>12 analysis modules</b> on an AWS pipeline: KPIs, ailments, hospitals, geography, trends, maternity, high-value claims, TAT and rejections</li>
+    <li><b>LLMs classify rejection reasons</b> and generate a client-ready PowerPoint</li>
+    <li><b>Report sharing</b> with client HR, original-file download and policy benchmarking</li>
+   </ul>
+   <div class="tags"><span>Python</span><span>AWS</span><span>LLMs</span><span>Claims analytics</span><span>327 commits · 45+ PRs</span></div>
+  </div>
+  <div class="result">
+   <div class="rk">Report turnaround</div>
+   <div class="bar"><span>Before</span><div><i style="width:100%"></i></div><b>30–55 min</b></div>
+   <div class="bar"><span>After</span><div><i style="width:36%;background:var(--lime)"></i></div><b>10–20 min</b></div>
+   <div class="big">40–60</div>
+   <div class="rk">analyst hours saved every month</div>
+  </div>
+ </article>
+
+
+ <article class="case">
+  <div>
+   <span class="st"><i></i>Live · running daily</span>
+   <h3>HRMS integrations</h3>
+   <p>When an employee joins or leaves, their insurance has to follow. I keep that sync running for 20+ client companies.</p>
+   <ul>
+    <li><b>10+ HR platforms</b>, including Keka, Zoho, greytHR, PeopleStrong and SuccessFactors</li>
+    <li><b>A new connector built from scratch</b> for an HR platform</li>
+    <li><b>An API migration</b> to a vendor's new version</li>
+    <li><b>Health checks</b> that catch missed leavers, missing staff and broken connections</li>
+   </ul>
+  </div>
+  <div class="flow" aria-hidden="true">
+   <div class="fl">HR platforms</div>
+   <div class="fc"><span>Keka</span><span>Zoho</span><span>greytHR</span><span>PeopleStrong</span><span>Zimyo</span><span>HROne</span><span>ZingHR</span><span>SuccessFactors</span></div>
+   <div class="fa"></div>
+   <div class="fh">Employee sync</div>
+   <div class="fa"></div>
+   <div class="fl">What depends on it</div>
+   <div class="fo"><span>Policy adds and removals</span><span>Enrollment dashboard</span><span>Claims tools</span><span>HR e-cards</span></div>
+  </div>
+  <svg id="map" viewBox="0 0 600 440" role="img" aria-label="HR platforms feed an employee sync, which drives policy adds and removals, the enrollment dashboard, claims tools and HR e-cards"></svg>
+ </article>
+
+ <div class="grid2" id="more"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+ <div class="head"><div><div class="kick">Skills</div><h2>What I bring</h2></div><p>Business analysis today, AI engineering next. Every skill here was used to ship something real.</p></div>
+ <div class="sk" id="sk"></div>
+</div></section>
+
+<section class="band" id="experience" style="padding-top:0"><div class="wrap">
+ <div class="head"><div><div class="kick">Experience</div><h2>Experience and education</h2></div><p></p></div>
+ <div class="exp">
+  <div class="when">Current</div>
+  <div>
+   <h3>Business Analyst</h3>
+   <div class="co">Pazcare · Bengaluru</div>
+   <p>Own features end to end: problem framing, requirements, analytics logic, AI-assisted development, QA and production. Built the Claim Analysis platform, HR platform integrations, claims team tools and AI workflows. Recognised among Pazcare's "The Game Changers".</p>
+  </div>
+ </div>
+ <div class="exp">
+  <div class="when">Education</div>
+  <div>
+   <h3>Engineering</h3>
+   <div class="co">M.G.M's Jawaharlal Nehru College of Engineering</div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band lessons"><div class="wrap">
+ <div class="head"><div><div class="kick">Lessons</div><h2>What production taught me</h2></div><p>The hard parts were rarely the code. They were the problems you can't see, and the people you depend on.</p></div>
+ <div class="les" id="les"></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+ <div><h2>Let's build something useful.</h2><p>Open to conversations about AI products, integrations and building with AI.</p></div>
+ <a class="btn a" href="https://www.linkedin.com/in/saurabhtehare/">Message me on LinkedIn</a>
+</div>
+<div class="wrap"><small>Client names and internal figures are left out on purpose, out of respect for my employer and its clients.</small></div>
+</footer>
+
+<script>
+{
+const M=[
+ ["In progress","AI engineering","AI insurance assistant","Working on an AI assistant for insurance customers: conversation design, LLM reliability and voice AI. Details stay private until launch."],
+ ["Live","AI workflow","Policy document reader","An Azure OpenAI workflow that reads group health policy PDFs, extracts structured policy details and classifies free-text claim rejection reasons."],
+ ["Reusable","AI workflows","Analysis on repeat","Turned claims analysis, settlement-ratio defence and TAT investigation into reusable AI-assisted workflows with automated slides."],
+ ["Used daily","Operations","Claims team tools","Built screens the claims team works in every day, HR-facing claims views and e-card downloads. Diagnosed claims rejected by insurers and documented each fix."],
+ ["Live in production","Product design","Enrollment dashboard","Redesigned the employee enrollment view with a cleaner layout, flexible benefit plans and a one-click Send reminder for HR."],
+ ["Fixed same day","Reliability","Production debugging","Found silent sync failures that reported success, and a data-loss bug that I fixed in production the same day before restoring the affected records."]
+];
+document.getElementById('more').innerHTML=M.map(m=>`<article class="case"><div><span class="st${m[0]=='In progress'?' wip':''}"><i></i>${m[0]}</span><h3>${m[2]}</h3><p style="margin:0">${m[3]}</p><div class="tags"><span>${m[1]}</span></div></div></article>`).join('');
+
+const K=[
+ ["AI engineering",["LLMs","Azure OpenAI","Claude Code","MCP","Prompt engineering","Conversational AI","Voice AI","ElevenLabs"]],
+ ["Python and AWS",["Python","SQL","Lambda","S3","DynamoDB","AppSync","Amplify","SES","CloudWatch"]],
+ ["Data and analytics",["PostgreSQL","Snowflake","dbt","ETL/ELT","Power BI","Excel","Claims analytics"]],
+ ["Backend and integrations",["Flask","REST APIs","OAuth","Webhooks","Keka","Zoho","greytHR","SuccessFactors","HROne"]],
+ ["Business analysis",["Requirements","Stakeholder management","Product thinking","ICR and settlement ratios","Debugging","Production support","Data recovery"]],
+ ["Tools",["Git","Bitbucket","Linear","Slack"]]
+];
+document.getElementById('sk').innerHTML=K.map(k=>`<div><h3>${k[0]}</h3><div class="tags">${k[1].map(t=>`<span>${t}</span>`).join('')}</div></div>`).join('');
+
+const S=[
+ ["Merged isn't live","Some deploys silently didn't happen. I now confirm a change is running before I call it done."],
+ ["Success can be a lie","Systems can report success while failing. I check outcomes, not status messages."],
+ ["Production is bigger","Real data is far larger than test data, and that hides speed problems. I test at realistic volumes."],
+ ["Checks by hand","When automated checks went down for weeks, I ran each one by hand and attached the results."],
+ ["Chasing other people","Vendor logins broke and partners went quiet. Much of the work was patient follow-up."],
+ ["Owning mistakes","When one of my tests disrupted a live system, I owned it and set rules so it can't happen again."]
+];
+document.getElementById('les').innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const svg=document.getElementById('map');
+const L=["Keka","Zoho","greytHR","PeopleStrong","Zimyo","HROne","ZingHR","SuccessFactors"];
+const R=["Policy adds and removals","Enrollment dashboard","Claims tools","HR e-cards"];
+const c=[290,210],F='font-family="Inter,sans-serif"';let h='';
+L.forEach((n,i)=>{const y=30+i*52;h+=`<path d="M150 ${y} C 220 ${y}, 220 ${c[1]}, ${c[0]-46} ${c[1]}" fill="none" stroke="var(--soft)" stroke-opacity=".45" stroke-width="1.5"/>`});
+R.forEach((n,i)=>{const y=60+i*100;h+=`<path d="M${c[0]+46} ${c[1]} C 370 ${c[1]}, 360 ${y}, 410 ${y}" fill="none" stroke="#ff6f59" stroke-width="2"/>`});
+L.forEach((n,i)=>{const y=30+i*52;h+=`<rect x="4" y="${y-16}" width="146" height="32" rx="16" fill="var(--panel)" stroke="var(--line)"/><text x="77" y="${y+5}" text-anchor="middle" fill="var(--ink)" font-size="14" ${F}>${n}</text>`});
+h+=`<circle cx="${c[0]}" cy="${c[1]+6}" r="50" fill="#002d26" opacity=".25"/><circle cx="${c[0]}" cy="${c[1]}" r="48" fill="#00463c"/><text x="${c[0]}" y="${c[1]-3}" text-anchor="middle" fill="#e6f5c8" font-size="15" font-weight="700" font-family="Inter Tight,sans-serif">Employee</text><text x="${c[0]}" y="${c[1]+15}" text-anchor="middle" fill="#e6f5c8" font-size="15" font-weight="700" font-family="Inter Tight,sans-serif">sync</text>`;
+R.forEach((n,i)=>{const y=60+i*100;h+=`<rect x="410" y="${y-22}" width="186" height="44" rx="10" fill="var(--bg)" stroke="var(--line)"/><rect x="410" y="${y-22}" width="5" height="44" rx="2" fill="#ff6f59"/><text x="506" y="${y+5}" text-anchor="middle" fill="var(--ink)" font-size="14" font-weight="600" ${F}>${n}</text>`});
+h+=`<text x="77" y="432" text-anchor="middle" fill="var(--soft)" font-size="13" ${F}>HR platforms</text><text x="503" y="432" text-anchor="middle" fill="var(--soft)" font-size="13" ${F}>What depends on it</text>`;
+svg.innerHTML=h;
+}
+</script>
+</body>
+</html>
